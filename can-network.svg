@@ -1,0 +1,104 @@
+<svg viewBox="0 0 1240 1072" xmlns="http://www.w3.org/2000/svg" font-family="Hiragino Kaku Gothic ProN, Hiragino Sans, Noto Sans JP, sans-serif"><rect x="370" y="18" width="500" height="86" rx="12" fill="#111827"/><text x="620" y="54" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">8CH CAN ゲートウェイ</text><text x="620" y="80" text-anchor="middle" fill="#cbd5e1" font-size="13">インパネ内蔵 ／ セグメント間の信号を中継する中心</text><g stroke="#94a3b8" stroke-width="2"><line x1="450" y1="104" x2="300" y2="150"/><line x1="790" y1="104" x2="940" y2="150"/><line x1="620" y1="104" x2="620" y2="406"/><line x1="480" y1="104" x2="300" y2="604"/><line x1="760" y1="104" x2="940" y2="604"/><line x1="300" y1="360" x2="300" y2="882"/><line x1="940" y1="836" x2="940" y2="882"/></g><rect x="20" y="150" width="560" height="210" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<path d="M20,160 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#2563eb"/>
+<text x="36" y="173" fill="#fff" font-size="16" font-weight="bold">Vehicle CAN 1 / 2 / 4（VCAN ＝ 車両CAN）</text>
+<text x="36" y="208" font-size="13" fill="#334155">車体・装備系の基幹。ゲートウェイは VCAN 4番に接続。</text>
+<text x="36" y="228" font-size="13" fill="#334155">ナビ自己診断「VCAN」画面の対象はこちら。</text>
+<rect x="36" y="248" width="157.98000000000002" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="51" y="268" font-size="13.5">BCM（1/2/4を中継）</text>
+<rect x="203.98000000000002" y="248" width="90.48000000000002" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="218.98000000000002" y="268" font-size="13.5">IPDM E/R</text>
+<rect x="304.46000000000004" y="248" width="192.0" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="319.46000000000004" y="268" font-size="13.5">コンビネーションメーター</text>
+<rect x="36" y="286" width="180.12" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="51" y="306" font-size="13.5">AVコントロールユニット</text>
+<rect x="226.12" y="286" width="178.5" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="241.12" y="306" font-size="13.5">エアバッグ診断ユニット</text>
+<rect x="414.62" y="286" width="133.68" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="429.62" y="306" font-size="13.5">A/Cオートアンプ</text>
+<rect x="36" y="324" width="138.0" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="51" y="344" font-size="13.5">パワーバックドア</text>
+<rect x="184.0" y="324" width="147.18" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="199.0" y="344" font-size="13.5">12Vサブバッテリー</text>
+<rect x="341.18" y="324" width="199.56" height="30" rx="6" fill="#fff" stroke="#93c5fd" stroke-width="1"/>
+<text x="356.18" y="344" font-size="13.5">ハンズフリーモジュール 他</text><rect x="660" y="150" width="560" height="172" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<path d="M660,160 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#64748b"/>
+<text x="676" y="173" fill="#fff" font-size="16" font-weight="bold">Diagnostic CAN ／ IT CAN</text>
+<text x="676" y="208" font-size="13" fill="#334155">診断とテレマティクス系。CONSULT はここから全セグメントを診断する。</text>
+<rect x="676" y="228" width="163.92000000000002" height="30" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="691" y="248" font-size="13.5">DLC（OBD2コネクタ）</text>
+<rect x="849.9200000000001" y="228" width="210.36" height="30" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="864.9200000000001" y="248" font-size="13.5">IVC（テレマティクス／TCU）</text>
+<rect x="676" y="266" width="260.04" height="30" rx="6" fill="#fff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="691" y="286" font-size="13.5">Ethernet 回線（ゲートウェイ配下）</text>
+<text x="676" y="308" font-size="12.5" fill="#64748b">※ ゲートウェイの DTC には各ユニットとの通信エラーが並ぶ</text><rect x="20" y="406" width="1200" height="152" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<path d="M20,416 a10,10 0 0 1 10,-10 h1180 a10,10 0 0 1 10,10 v24 h-1200 z" fill="#ea580c"/>
+<text x="36" y="429" fill="#fff" font-size="16" font-weight="bold">ITS CAN 1〜6（運転支援系）</text>
+<text x="36" y="464" font-size="13" fill="#334155">ProPILOT 系センサと ADAS のネットワーク。ゲートウェイは 1番・4番に接続。</text>
+<rect x="36" y="484" width="202.8" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="51" y="504" font-size="13.5">ADASコントロールユニット2</text>
+<rect x="248.8" y="484" width="124.5" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="263.8" y="504" font-size="13.5">フロントカメラ</text>
+<rect x="383.3" y="484" width="165.0" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="398.3" y="504" font-size="13.5">距離センサ（ミリ波）</text>
+<rect x="558.3" y="484" width="156.36" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="573.3" y="504" font-size="13.5">サイドレーダ FL/FR</text>
+<rect x="724.66" y="484" width="142.86" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="739.66" y="504" font-size="13.5">リアレーダ RL/RR</text>
+<rect x="877.52" y="484" width="187.68" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="892.52" y="504" font-size="13.5">AVMコントロールユニット</text>
+<rect x="1075.2" y="484" width="70.5" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="1090.2" y="504" font-size="13.5">ソナー</text>
+<rect x="36" y="522" width="192.0" height="30" rx="6" fill="#fff" stroke="#fdba74" stroke-width="1"/>
+<text x="51" y="542" font-size="13.5">ドライバーモニターカメラ</text><rect x="20" y="604" width="560" height="212" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="3"/>
+<path d="M20,614 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#059669"/>
+<text x="36" y="627" fill="#fff" font-size="16" font-weight="bold">Chassis CAN 1〜6（シャシ系）</text>
+<rect x="484" y="610" width="86" height="22" rx="11" fill="#ffffff"/>
+<text x="527" y="625" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111827">● 取得中</text>
+<text x="36" y="662" font-size="13" fill="#334155">操舵・制動系。ゲートウェイは 4番に接続。</text>
+<text x="36" y="684" font-size="13.5" font-weight="bold" fill="#065f46">★ 実測タップ: 舵角センサ M72（pin 6=H / 7=L）はこの系のどれか（番号は未確認）</text>
+<rect x="36" y="704" width="219.0" height="30" rx="6" fill="#fff" stroke="#6ee7b7" stroke-width="1"/>
+<text x="51" y="724" font-size="13.5">シャシコントロールモジュール</text>
+<rect x="265.0" y="704" width="227.64000000000001" height="30" rx="6" fill="#fff" stroke="#6ee7b7" stroke-width="1"/>
+<text x="280.0" y="724" font-size="13.5">↑ Drivetrain CAN 1 へも中継</text>
+<rect x="36" y="742" width="105.60000000000001" height="30" rx="6" fill="#fff" stroke="#6ee7b7" stroke-width="1"/>
+<text x="51" y="762" font-size="13.5">EPS / DAST</text>
+<rect x="151.60000000000002" y="742" width="266.385" height="30" rx="6" fill="#fff" stroke="#059669" stroke-width="2.4"/>
+<text x="166.60000000000002" y="762" font-size="13.5">✓ インテリジェントブレーキユニット</text>
+<rect x="36" y="780" width="167.565" height="30" rx="6" fill="#fff" stroke="#059669" stroke-width="2.4"/>
+<text x="51" y="800" font-size="13.5">✓ ABSアクチュエータ</text>
+<rect x="213.565" y="780" width="117.88499999999999" height="30" rx="6" fill="#fff" stroke="#059669" stroke-width="2.4"/>
+<text x="228.565" y="800" font-size="13.5">✓ 舵角センサ</text>
+<rect x="341.45" y="780" width="187.68" height="30" rx="6" fill="#fff" stroke="#6ee7b7" stroke-width="1"/>
+<text x="356.45" y="800" font-size="13.5">AWDコントロールユニット</text><rect x="660" y="604" width="560" height="232" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+<path d="M660,614 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#dc2626"/>
+<text x="676" y="627" fill="#fff" font-size="16" font-weight="bold">Drivetrain CAN 1 / 2（駆動系）</text>
+<rect x="1124" y="610" width="86" height="22" rx="11" fill="#ffffff"/>
+<text x="1167" y="625" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111827">● 取得中</text>
+<text x="676" y="662" font-size="13" fill="#334155">パワートレイン制御系。ゲートウェイは 2番に接続。</text>
+<text x="676" y="682" font-size="13" fill="#334155">従来「EV CAN」と呼んでいたもの。</text>
+<text x="676" y="704" font-size="13.5" font-weight="bold" fill="#7f1d1d">★ 実測タップ: ECM コネクタ E167（pin 4=H / 3=L）</text>
+<rect x="676" y="724" width="225.34500000000003" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="691" y="744" font-size="13.5">✓ ECM（1/2番＋Engine CAN）</text>
+<rect x="911.345" y="724" width="179.985" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="926.345" y="744" font-size="13.5">✓ VCM（e-POWER制御）</text>
+<rect x="676" y="762" width="241.005" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="691" y="782" font-size="13.5">✓ フロント インバータ/モーター</text>
+<rect x="927.005" y="762" width="214.005" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="942.005" y="782" font-size="13.5">✓ リア インバータ/モーター</text>
+<rect x="676" y="800" width="208.065" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="691" y="820" font-size="13.5">✓ 駆動用バッテリー（LBC）</text>
+<rect x="894.065" y="800" width="252.885" height="30" rx="6" fill="#fff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="909.065" y="820" font-size="13.5">✓ ジェネレータ（発電用モーター）</text><rect x="20" y="882" width="560" height="114" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<path d="M20,892 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#7c3aed"/>
+<text x="36" y="905" fill="#fff" font-size="16" font-weight="bold">MCAN（M-CAN ＝ マルチメディアCAN）</text>
+<text x="36" y="940" font-size="13" fill="#334155">AV専用線。ナビ自己診断「MCAN」画面の対象。</text>
+<rect x="36" y="960" width="175.8" height="30" rx="6" fill="#fff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="51" y="980" font-size="13.5">AVユニット ⇔ メーター</text>
+<rect x="221.8" y="960" width="195.24" height="30" rx="6" fill="#fff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="236.8" y="980" font-size="13.5">セパレートアンプ（BOSE）</text>
+<rect x="427.04" y="960" width="52.68" height="30" rx="6" fill="#fff" stroke="#c4b5fd" stroke-width="1"/>
+<text x="442.04" y="980" font-size="13.5">TCU</text><rect x="660" y="882" width="560" height="96" rx="10" fill="#fffbeb" stroke="#92400e" stroke-width="1.5"/>
+<path d="M660,892 a10,10 0 0 1 10,-10 h540 a10,10 0 0 1 10,10 v24 h-560 z" fill="#92400e"/>
+<text x="676" y="905" fill="#fff" font-size="16" font-weight="bold">Engine CAN</text>
+<text x="676" y="940" font-size="13" fill="#334155">ECM のもう1系統。実測タップ候補: E167（pin 18/17）。</text>
+<text x="676" y="960" font-size="13" fill="#334155">相手モジュールは未確認（発電系制御と推定）。未キャプチャ。</text><g font-size="12" fill="#475569"><text x="215" y="140" text-anchor="middle">VCAN 4番に接続</text><text x="990" y="140" text-anchor="middle">Diag / IT CAN</text><text x="545" y="387" text-anchor="middle">ITS CAN 1・4番</text><text x="215" y="585" text-anchor="middle">Chassis CAN 4番</text><text x="1020" y="585" text-anchor="middle">Drivetrain CAN 2番</text><text x="1035" y="863" text-anchor="middle">Engine CAN は ECM 経由</text></g><text x="20" y="1030" font-size="13" fill="#5a6472">凡例: ✓ = 信号が判明しているモジュール（2026-11-29 実測）。太枠＋「取得中」の2バスが現在キャプチャ中で、★は実測タップ点。</text><text x="20" y="1054" font-size="13" fill="#5a6472">モジュールの所属は北米 T33 サービスマニュアル（LAN System）に基づく。国内仕様の配線図ではないため、e-POWER 固有部は実測からの読み替え。</text></svg>
