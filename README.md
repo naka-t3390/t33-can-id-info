@@ -21,7 +21,7 @@
 ECM が直接つながるのは Drivetrain CAN と Engine CAN で、Vehicle CAN 側とはゲートウェイ越しです。
 MCAN（Multimedia CAN）は AV 専用（AVコントロールユニット、コンビネーションメーター、BOSEアンプ、TCU）です。
 
-## 特に知りたいもの（情報募集中）
+## 特に知りたいこと（情報募集中）
 
 | 対象 | 状況 |
 |---|---|
